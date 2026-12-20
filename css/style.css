@@ -6228,4 +6228,85 @@ body:not([data-theme='light']) .connect-meta-item:hover .connect-meta-icon {
         align-items: flex-start;
         padding-left: 1.5rem;
     }
+}
+
+/* ============================================
+   DETAILED WORK EXPERIENCE CARD
+   ============================================ */
+.timeline-item .timeline-content.experience-card {
+    text-align: left;
+}
+
+.experience-location {
+    font-size: 0.78rem;
+    white-space: nowrap;
+}
+
+.experience-subrole {
+    padding: 0.9rem 1rem;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+[data-theme='light'] .experience-subrole {
+    background: rgba(0, 121, 107, 0.04);
+    border: 1px solid rgba(0, 121, 107, 0.14);
+}
+
+.experience-project-title {
+    font-size: 0.92rem;
+    color: var(--text-primary);
+}
+
+.experience-role-badge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    color: var(--accent-color);
+    background: rgba(0, 210, 160, 0.1);
+    border: 1px solid rgba(0, 210, 160, 0.25);
+    white-space: nowrap;
+}
+
+[data-theme='light'] .experience-role-badge {
+    color: #00695c;
+    background: rgba(0, 121, 107, 0.1);
+    border-color: rgba(0, 121, 107, 0.25);
+}
+
+.experience-status-badge {
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 0.18rem 0.5rem;
+    border-radius: 999px;
+    color: #10b981;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+}
+
+[data-theme='light'] .experience-status-badge {
+    color: #047857;
+    background: rgba(16, 185, 129, 0.14);
+    border-color: rgba(5, 150, 105, 0.35);
+}
+
+.experience-bullets {
+    margin: 0.4rem 0 0.75rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.experience-tech-tags {
+    gap: 6px;
+    padding-top: 8px;
+}
+
+.experience-card .tech-tag {
+    font-size: 0.7rem;
+    padding: 2px 7px;
+    line-height: 1.4;
 }

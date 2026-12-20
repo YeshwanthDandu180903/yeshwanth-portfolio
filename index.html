@@ -30,7 +30,7 @@
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css?v=24">
-    <link rel="stylesheet" href="css/chat.css?v=17">
+    <!-- <link rel="stylesheet" href="css/chat.css?v=17"> (Temporarily disabled for RAG chatbot upgrade) -->
 
     <!-- Vercel Web Analytics -->
     <script>
@@ -612,8 +612,81 @@
             <div class="row justify-content-center">
                 <div class="col-lg-10">
                     <div class="timeline">
-                        <!-- Item 1 -->
+                        <!-- Item 1: Yugaas -->
                         <div class="timeline-item left">
+                            <div class="timeline-content experience-card glass-card p-4">
+                                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                                    <span class="date badge bg-accent">Mar 2026 – Present</span>
+                                    <span class="experience-location small text-muted-light">
+                                        <i class="fas fa-map-marker-alt me-1 text-accent"></i>Hyderabad, India
+                                    </span>
+                                </div>
+                                <h4 class="h5 fw-bold mb-1">AI Engineer &amp; Software Developer</h4>
+                                <h5 class="h6 text-muted-accent mb-3">Yugaas – Independent Engineering Team</h5>
+
+                                <!-- Sub-project 1: ChatPlug -->
+                                <div class="experience-subrole">
+                                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                                        <h6 class="fw-bold mb-0 experience-project-title">ChatPlug – Multi-Tenant RAG Platform</h6>
+                                        <span class="experience-role-badge">AI Engineer</span>
+                                    </div>
+                                    <ul class="project-points-list experience-bullets">
+                                        <li>Developed an end-to-end RAG pipeline covering document ingestion, text extraction, semantic chunking, BGE embedding generation, Qdrant vector search, and cross-encoder reranking.</li>
+                                        <li>Implemented tenant-isolated knowledge bases and context-aware retrieval workflows, integrating Groq LLMs for document-grounded question answering.</li>
+                                        <li>Currently developing LLM evaluation workflows to assess response quality, contextual relevance, and retrieval performance.</li>
+                                    </ul>
+                                    <div class="tech-stack-tags experience-tech-tags">
+                                        <span class="tech-tag cyan">Python</span>
+                                        <span class="tech-tag blue">FastAPI</span>
+                                        <span class="tech-tag blue">PostgreSQL</span>
+                                        <span class="tech-tag pink">Qdrant</span>
+                                        <span class="tech-tag cyan">Redis</span>
+                                        <span class="tech-tag purple">BGE Embeddings</span>
+                                        <span class="tech-tag purple">Cross-Encoder Reranking</span>
+                                        <span class="tech-tag cyan">Groq</span>
+                                        <span class="tech-tag gold">Docker</span>
+                                        <span class="tech-tag gold">AWS EC2</span>
+                                    </div>
+                                </div>
+
+                                <!-- Sub-project 2: Fitflix -->
+                                <div class="experience-subrole mt-3">
+                                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                                        <h6 class="fw-bold mb-0 experience-project-title">Fitflix – Multi-Branch Fitness &amp; Telehealth Platform</h6>
+                                        <div class="d-flex flex-wrap align-items-center gap-1">
+                                            <span class="experience-status-badge">LIVE – Android &amp; iOS</span>
+                                            <span class="experience-role-badge">Software Developer</span>
+                                        </div>
+                                    </div>
+                                    <ul class="project-points-list experience-bullets">
+                                        <li>Developed backend services and booking workflows for group classes, therapy sessions, and events, including atomic seat and credit locking, waitlist management, and automatic waitlist promotion.</li>
+                                        <li>Built a Next.js front-desk dashboard for member management, nutrition plans, body composition reports, and operational monitoring.</li>
+                                        <li>Developed Flutter mobile application features for member onboarding, class and therapy bookings, meal tracking, sleep and habit tracking, and coach-member communication.</li>
+                                        <li>Implemented offline data synchronization using SQLite (Drift) and integrated in-app video sessions with cloud recording.</li>
+                                    </ul>
+                                    <div class="tech-stack-tags experience-tech-tags">
+                                        <span class="tech-tag blue">TypeScript</span>
+                                        <span class="tech-tag blue">Dart</span>
+                                        <span class="tech-tag cyan">Bun</span>
+                                        <span class="tech-tag purple">Express.js</span>
+                                        <span class="tech-tag cyan">Next.js</span>
+                                        <span class="tech-tag cyan">React</span>
+                                        <span class="tech-tag cyan">Flutter</span>
+                                        <span class="tech-tag pink">MongoDB</span>
+                                        <span class="tech-tag pink">Mongoose</span>
+                                        <span class="tech-tag blue">SQLite (Drift)</span>
+                                        <span class="tech-tag purple">Riverpod</span>
+                                        <span class="tech-tag cyan">Socket.IO</span>
+                                        <span class="tech-tag gold">AWS (EC2, S3)</span>
+                                        <span class="tech-tag gold">Firebase (Auth, FCM)</span>
+                                        <span class="tech-tag purple">ZegoCloud</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 2: Makri Solutions -->
+                        <div class="timeline-item right">
                             <div class="timeline-content glass-card p-4">
                                 <span class="date badge bg-accent mb-2">May 2024 – June 2024</span>
                                 <h4 class="h5 fw-bold">Data Analysis Intern</h4>
@@ -706,6 +779,86 @@
                                 <span class="tech-tag purple">#Express.js</span>
                                 <span class="tech-tag pink">#MongoDB</span>
                                 <span class="tech-tag gold">#TailwindCSS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: SwayamMail (Multi-Tenant Email Automation Platform) -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="mobile-fullstack mlops-cloud">
+                    <div class="project-card-modern fade-in-section">
+                        <div class="project-thumb">
+                            <img src="images/swayammail/swayammail.svg" alt="SwayamMail Multi-Tenant Email Automation Platform">
+                            <div class="project-action-overlay">
+                                <a href="https://github.com/YeshwanthDandu180903" target="_blank"
+                                    class="project-btn" title="View Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">SwayamMail</h3>
+                            <span class="project-category">Multi-Tenant Email Automation Platform • 2026</span>
+                            <ul class="project-points-list">
+                                <li>India-first platform for Email OTP auth, transactional emails, and marketing campaigns via a unified REST API.</li>
+                                <li>Async delivery with AWS SES, SQS priority queues, retries, Dead Letter Queues (DLQ), and a separate Go worker.</li>
+                                <li>Tenant isolation, API key auth, quotas, rate limiting, domain verification, and automated bounce/complaint suppression.</li>
+                                <li>HMAC-SHA256 signed webhooks with delivery tracking, retries, and email open/click analytics.</li>
+                            </ul>
+                            <div class="tech-stack-tags">
+                                <span class="tech-tag blue">#TypeScript</span>
+                                <span class="tech-tag cyan">#Node.js</span>
+                                <span class="tech-tag purple">#Express.js</span>
+                                <span class="tech-tag cyan">#Go</span>
+                                <span class="tech-tag blue">#Next.js</span>
+                                <span class="tech-tag cyan">#Supabase</span>
+                                <span class="tech-tag blue">#PostgreSQL</span>
+                                <span class="tech-tag gold">#AWS-SES</span>
+                                <span class="tech-tag gold">#AWS-SQS</span>
+                                <span class="tech-tag gold">#AWS-SNS</span>
+                                <span class="tech-tag gold">#Docker</span>
+                                <span class="tech-tag pink">#AWS-EC2</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Cafe POS & Floor Management System (Chapter 5 Café) -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="mobile-fullstack mlops-cloud">
+                    <div class="project-card-modern fade-in-section">
+                        <div class="project-thumb">
+                            <img src="images/cafe_pos/cafe_pos.svg" alt="Cafe POS & Floor Management System for Chapter 5 Café">
+                            <div class="project-action-overlay">
+                                <a href="https://github.com/YeshwanthDandu180903" target="_blank"
+                                    class="project-btn" title="View Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Cafe POS &amp; Floor Management</h3>
+                            <span class="project-category">Built for Chapter 5 Café • 2026</span>
+                            <ul class="project-points-list">
+                                <li>Role-based system with 7 live staff interfaces (gate, counter, steward, waiter, kitchen, bar, and valet) plus guest QR ordering.</li>
+                                <li>Server-side ESC/POS thermal receipt printing over TCP with automatic printer discovery and IP recovery.</li>
+                                <li>Transaction-safe table transfers, merging, and billing using MySQL transactions with real-DB integration tests.</li>
+                                <li>Self-healing on-prem setup (Ubuntu, Docker, Caddy, Cloudflare Tunnel) with outage recovery, nightly backups, and weekly owner reports.</li>
+                            </ul>
+                            <div class="tech-stack-tags">
+                                <span class="tech-tag blue">#TypeScript</span>
+                                <span class="tech-tag cyan">#React</span>
+                                <span class="tech-tag cyan">#Node.js</span>
+                                <span class="tech-tag purple">#Express.js</span>
+                                <span class="tech-tag purple">#tRPC</span>
+                                <span class="tech-tag blue">#MySQL</span>
+                                <span class="tech-tag pink">#Drizzle-ORM</span>
+                                <span class="tech-tag cyan">#TailwindCSS</span>
+                                <span class="tech-tag gold">#Vite</span>
+                                <span class="tech-tag gold">#Docker</span>
+                                <span class="tech-tag gold">#Caddy</span>
+                                <span class="tech-tag gold">#Cloudflare-Tunnel</span>
+                                <span class="tech-tag blue">#Capacitor</span>
+                                <span class="tech-tag pink">#Vitest</span>
                             </div>
                         </div>
                     </div>
@@ -1155,7 +1308,7 @@
     <!-- Footer -->
     <footer class="footer py-4">
         <div class="container text-center">
-            <p class="mb-0 small text-muted-light">&copy; 2026 Yeshwanth Dandu. All Rights Reserved.</p>
+            <p class="mb-0 small text-muted-light">&copy; 2027 Yeshwanth Dandu. All Rights Reserved.</p>
             <p class="mb-0 x-small text-muted-dark mt-1">Design inspired by Modern Data Science Aesthetics.</p>
         </div>
     </footer>
@@ -1175,16 +1328,18 @@
         </div>
     </div>
 
-    <!-- RAG Chat Widget -->
-    <div class="chat-widget">
-        <!-- Chat Toggle Button -->
+    <!-- ============================================================
+         RAG CHAT WIDGET (TEMPORARILY DISABLED)
+         Codebase is preserved for future RAG chatbot improvements.
+         To re-enable: uncomment this block, css/chat.css, and js/chat.js.
+    ============================================================ -->
+    <!--
+    <div class="chat-widget" style="display: none !important;">
         <button id="chat-toggle" class="chat-toggle">
             <i class="fas fa-comments" id="chat-icon"></i>
         </button>
 
-        <!-- Chat Window -->
         <div id="chat-window" class="chat-window">
-            <!-- Header -->
             <div class="chat-header">
                 <div class="d-flex align-items-center gap-2">
                     <img src="images/personal/my_photo.jpeg" alt="AI Assistant" class="chat-avatar">
@@ -1198,14 +1353,11 @@
                 </button>
             </div>
 
-            <!-- Messages Area -->
             <div id="chat-messages" class="chat-messages">
-                <!-- Welcome Message -->
                 <div class="message bot">
                     Hello! I'm Yeshwanth's AI portfolio assistant. Ask me anything about his skills, projects, or
                     experience!
                 </div>
-                <!-- Suggestions -->
                 <div class="chat-suggestions">
                     <span class="suggestion-chip">Skills?</span>
                     <span class="suggestion-chip">Is he fit for Data Scientist role?</span>
@@ -1214,7 +1366,6 @@
                 </div>
             </div>
 
-            <!-- Input Area -->
             <div class="chat-input-area">
                 <input type="text" id="chat-input" placeholder="Type your question..." autocomplete="off">
                 <button id="chat-send-btn" class="chat-send-btn">
@@ -1223,6 +1374,7 @@
             </div>
         </div>
     </div>
+    -->
 
     <!-- Scripts -->
     <!-- Scripts -->
@@ -1231,7 +1383,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
     <script src="js/config.js?v=14"></script>
     <script src="js/main.js?v=16"></script>
-    <script src="js/chat.js?v=14"></script>
+    <!-- <script src="js/chat.js?v=14"></script> (Temporarily disabled for RAG chatbot upgrade) -->
 </body>
 
 </html>
