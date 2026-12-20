@@ -6152,7 +6152,7 @@ body:not([data-theme='light']) .btn-connect-outline:hover {
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 4rem;
+    gap: 2.75rem;
 }
 
 .connect-meta-item {
